@@ -15,12 +15,12 @@ export * from '#nitro/PlatformContext'
   implementation: { className: 'HybridPlatformContext' },
 })
 export declare class PlatformContext extends HybridObject {
-  /** Persistent app directory. Apple reads NitroSQLite_AppGroup and NitroSQLite_DatabaseLocation, falling back to the matching RNNitroSQLite_* key when the neutral key is absent. Android uses Context.filesDir.
+  /** Persistent app directory. iOS reads NitroSQLite_AppGroup and NitroSQLite_DatabaseLocation, falling back to the matching RNNitroSQLite_* key when the neutral key is absent. macOS reads only the app group and otherwise uses an Application Support directory named after the bundle identifier. Android uses Context.filesDir.
    * @throws If a selected setting is not a string, or the application context or configured directory is unavailable.
    */
   static readonly databaseDirectory: string
   /** Android's cache directory for SQLite temporary files. Apple uses SQLite's default temporary directory. */
   static readonly temporaryDirectory?: string
-  /** Documents directory used to migrate existing Apple databases when ApplicationSupport is selected. */
+  /** Documents directory used to migrate existing iOS databases when ApplicationSupport is selected. Unset on macOS and Android. */
   static readonly legacyDatabaseDirectory?: string
 }
