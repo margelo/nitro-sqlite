@@ -1,6 +1,6 @@
 # nitro-sqlite-vec
 
-Opt-in [sqlite-vec](https://github.com/asg017/sqlite-vec) vector search for `nitro-sqlite` on NitroUI iOS and Android. The extension links to the adapter's single SQLite engine. It does not load native extensions at runtime or bundle another SQLite engine.
+Opt-in [sqlite-vec](https://github.com/asg017/sqlite-vec) vector search for `nitro-sqlite` on NitroUI iOS, Android, and macOS. The extension links to the adapter's single SQLite engine. It does not load native extensions at runtime or bundle another SQLite engine.
 
 ## Installation
 
@@ -42,4 +42,4 @@ The companion also exports `isVecAvailable`, `VectorColumnType`, `VectorDistance
 
 ## Package contents
 
-Package builds copy the shared sqlite-vec source, query helpers, and matching core SQLite headers into the archive and generate Nitro bindings. Installed archives include these inputs and do not need this repository or an example app. The iOS manifest uses the native package aliases supplied by the NitroUI CLI; Android links the discovered `NitroSQLite` target. The included privacy manifest declares no tracking or data collection by this extension. See `THIRD_PARTY_NOTICES.md` for bundled source licenses.
+Package builds copy the shared sqlite-vec source, query helpers, and matching core SQLite headers into the archive and generate Nitro bindings. Installed archives include these inputs and do not need this repository or an example app. The Swift manifest for iOS and macOS uses the native package aliases supplied by the NitroUI CLI; Android links the discovered `NitroSQLite` target. The included privacy manifest declares no tracking or data collection by this extension. See `THIRD_PARTY_NOTICES.md` for bundled source licenses.

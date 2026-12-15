@@ -13,7 +13,7 @@ let settings: [CXXSetting] = [
 // The CLI evaluates this manifest in its app-nitrosqlite wrapper beside nitro-core.
 let package = Package(
   name: "NitroSQLite",
-  platforms: [.iOS(.v16)],
+  platforms: [.iOS(.v16), .macOS(.v13)],
   products: [.library(name: "NitroSQLite", targets: ["NitroSQLite", "NitroSQLiteRegistration"])],
   dependencies: [.package(path: "../nitro-core")],
   targets: [

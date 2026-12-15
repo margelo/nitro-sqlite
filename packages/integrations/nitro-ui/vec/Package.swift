@@ -14,7 +14,7 @@ let flags: [CXXSetting] = [
 // NitroUI CLI aliases native modules by module name in .nitro/native.
 let package = Package(
   name: "NitroSQLiteVec",
-  platforms: [.iOS(.v16)],
+  platforms: [.iOS(.v16), .macOS(.v13)],
   products: [.library(name: "NitroSQLiteVec", targets: ["NitroSQLiteVec", "NitroSQLiteVecRegistration"])],
   dependencies: [.package(path: "../nitro-core"), .package(path: "../app-nitrosqlite")],
   targets: [
