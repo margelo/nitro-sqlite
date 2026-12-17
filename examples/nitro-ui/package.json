@@ -1,10 +1,10 @@
 {
   "dependencies": {
-    "nitro-ui-renderer": "0.2.0",
-    "nitro-ui-cli": "0.2.0",
+    "nitro-ui-renderer": "0.6.1",
+    "nitro-ui-cli": "0.6.1",
     "react": "19.3.0",
-    "nitro-ui-core": "0.2.0",
-    "nitro-ui-harness": "0.2.0",
+    "nitro-ui-core": "0.6.1",
+    "nitro-ui-harness": "0.6.1",
     "drizzle-orm": "0.45.4",
     "nitro-sqlite-drizzle": "file:../../packages/integrations/nitro-ui/drizzle",
     "nitro-sqlite": "file:../../packages/nitro-sqlite",
@@ -19,7 +19,7 @@
     "stream-browserify": "^3.0.0",
     "util": "^0.12.5",
     "app-exampletools": "workspace:*",
-    "nitro-ui-navigation": "0.2.0",
+    "nitro-ui-navigation": "0.6.1",
     "nitro-sqlite-vec": "file:../../packages/integrations/nitro-ui/vec",
     "kysely": "0.29.9",
     "@mikro-orm/core": "7.2.13",

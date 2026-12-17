@@ -9,7 +9,7 @@ import {
   type ReactNode,
 } from 'react'
 import {
-  createListDataSource,
+  ListDataSource,
   List,
   useSafeAreaInsets,
   Text,
@@ -30,7 +30,7 @@ export const colors = {
   error: '#b91c1c',
 }
 
-const pageSource = createListDataSource<{ body: null }>()
+const pageSource = new ListDataSource<{ body: null }>()
 pageSource.replaceData([{ type: 'body', key: 'body', data: null }])
 
 /** Scrollable screen content below the app's persistent navigation header. */
