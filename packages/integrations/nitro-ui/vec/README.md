@@ -10,7 +10,7 @@ Install `nitro-sqlite` and `nitro-sqlite-vec` from the `alpha` tag as direct app
 bun add --exact nitro-sqlite@alpha nitro-sqlite-vec@alpha
 ```
 
-This 11.0.0 alpha package targets NitroUI SDK 0.2.0 and its matching Nitro Core runtime. It is separate from `react-native-nitro-sqlite-vec`, which remains the React Native companion.
+This 11.0.0 alpha package targets NitroUI SDK 0.6.1 and its matching Nitro Core runtime. It is separate from `react-native-nitro-sqlite-vec`, which remains the React Native companion.
 
 ## Register before opening connections
 

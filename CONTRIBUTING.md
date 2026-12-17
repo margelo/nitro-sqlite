@@ -34,7 +34,7 @@ Do not edit the copied `src/` or `cpp/` directories inside `packages/react-nativ
 
 The host-specific companions live under `packages/integrations/react-native` and `packages/integrations/nitro-ui`. Shared Drizzle implementation lives in `packages/nitro-sqlite-drizzle-core`. Shared Kysely and MikroORM implementation lives in `shared/orm`. Their preparation scripts copy shared sources into each companion before packaging. Edit the shared source or the host's platform files rather than the generated copies.
 
-The NitroUI example lives in `examples/nitro-ui` and has its own lockfile and SDK dependencies. Follow the [NitroUI installation guide](https://sqlite.margelo.com/docs/11.0-alpha/nitro-ui#run-the-repository-example) to run it with SDK 0.2.0. React Native's example and Nitro dependencies remain separate.
+The NitroUI example lives in `examples/nitro-ui` and has its own lockfile and SDK dependencies. Follow the [NitroUI installation guide](https://sqlite.margelo.com/docs/11.0-alpha/nitro-ui#run-the-repository-example) to run it with SDK 0.6.1. React Native's example and Nitro dependencies remain separate.
 
 The [release workflow](https://sqlite.margelo.com/docs/11.0-alpha/guides/releasing) publishes the six React Native packages and the six NitroUI packages together.
 
