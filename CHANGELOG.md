@@ -1,5 +1,17 @@
 # Changelog
 
+## [11.1.0-alpha.2](https://github.com/margelo/nitro-sqlite/compare/v11.0.0-alpha.2...v11.1.0-alpha.2) (2026-12-17)
+
+
+### ✨ Features
+
+* **macos:** support the NitroUI adapter and Vec on macOS ([#653](https://github.com/margelo/nitro-sqlite/issues/653)) ([19768ab](https://github.com/margelo/nitro-sqlite/commit/19768abf77607a3edae5b72ab26410d6b39837da))
+
+
+### 🏗️ Project configuration and build flow
+
+* **example:** update the NitroUI example to SDK 0.6.1 ([#655](https://github.com/margelo/nitro-sqlite/issues/655)) ([0ce5218](https://github.com/margelo/nitro-sqlite/commit/0ce52185829d05174e00d2f3c771865e3df2ff25))
+
 ## [11.0.0-alpha.2](https://github.com/margelo/nitro-sqlite/compare/v11.0.0-alpha.1...v11.0.0-alpha.2) (2026-12-04)
 
 
