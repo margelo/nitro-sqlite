@@ -1,3 +1,11 @@
+<a href="https://margelo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
+    <img alt="react-native-nitro-sqlite-vec" src="./.github/assets/banner-light.png" />
+  </picture>
+</a>
+
 # react-native-nitro-sqlite-vec
 
 Opt-in [sqlite-vec](https://github.com/asg017/sqlite-vec) support for [`react-native-nitro-sqlite`](https://github.com/margelo/react-native-nitro-sqlite). sqlite-vec is statically linked into the core package's SQLite build, so it does not load an extension at runtime.
