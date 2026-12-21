@@ -1,3 +1,11 @@
+<a href="https://margelo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
+    <img alt="nitro-sqlite-typeorm" src="./.github/assets/banner-light.png" />
+  </picture>
+</a>
+
 # nitro-sqlite-typeorm
 
 TypeORM maps entities to SQLite tables. This package connects TypeORM's `react-native` DataSource to Nitro SQLite's callback adapter on NitroUI.

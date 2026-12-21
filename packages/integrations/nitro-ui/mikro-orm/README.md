@@ -1,3 +1,11 @@
+<a href="https://margelo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
+    <img alt="nitro-sqlite-mikro-orm" src="./.github/assets/banner-light.png" />
+  </picture>
+</a>
+
 # Nitro SQLite for MikroORM
 
 `NitroSQLiteDriver` runs MikroORM 7.2 queries against a local Nitro SQLite database in NitroUI.
