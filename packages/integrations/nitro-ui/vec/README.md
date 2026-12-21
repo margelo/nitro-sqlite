@@ -1,3 +1,11 @@
+<a href="https://margelo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
+    <img alt="nitro-sqlite-vec" src="./.github/assets/banner-light.png" />
+  </picture>
+</a>
+
 # nitro-sqlite-vec
 
 Opt-in [sqlite-vec](https://github.com/asg017/sqlite-vec) vector search for `nitro-sqlite` on NitroUI iOS, Android, and macOS. The extension links to the adapter's single SQLite engine. It does not load native extensions at runtime or bundle another SQLite engine.

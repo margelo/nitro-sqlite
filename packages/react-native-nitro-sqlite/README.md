@@ -1,3 +1,11 @@
+<a href="https://margelo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
+    <img alt="react-native-nitro-sqlite" src="./.github/assets/banner-light.png" />
+  </picture>
+</a>
+
 # react-native-nitro-sqlite
 
 SQLite for React Native, built with [Nitro Modules](https://nitro.margelo.com/). It provides synchronous and asynchronous queries, transactions, prepared statements, and batch operations. NitroUI apps use the separate [`nitro-sqlite`](https://www.npmjs.com/package/nitro-sqlite) package with the same API.

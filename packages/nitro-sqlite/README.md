@@ -1,3 +1,11 @@
+<a href="https://margelo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
+    <img alt="nitro-sqlite" src="./.github/assets/banner-light.png" />
+  </picture>
+</a>
+
 # NitroUI SQLite
 
 SQLite for NitroUI on iOS, Android, and macOS. It shares its database operations, connection queues, transactions, prepared statements, result conversion, and SQLite amalgamation with `react-native-nitro-sqlite`.
