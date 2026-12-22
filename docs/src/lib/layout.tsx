@@ -28,7 +28,7 @@ export function homeOptions({
   return {
     nav: {
       title: <Brand />,
-      children: <span className="lg:hidden">{selector}</span>,
+      children: <span className="ms-4 lg:hidden">{selector}</span>,
     },
     links: [
       { text: 'Docs', url: docsUrl, active: 'nested-url' },
@@ -98,7 +98,7 @@ function Brand({ className = '' }: { className?: string }) {
         height={28}
         priority
       />
-      <span className="font-semibold tracking-[-0.045em] text-[1.05rem] max-[28rem]:in-[header]:sr-only">
+      <span className="font-semibold tracking-[-0.045em] text-[1.05rem] max-[29rem]:in-[header]:sr-only">
         NitroSQLite
       </span>
     </span>
